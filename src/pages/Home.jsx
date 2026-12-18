@@ -51,7 +51,7 @@ const Home = () => {
               I manage the delivery of AI products within an organisation <br />
               of around 3,000 people. The role involves bringing engineering, <br />
               operations, and business teams together to define requirements, <br />
-              et priorities, and coordinate releases. That includes making sure the <br />
+              set priorities, and coordinate releases. That includes making sure the <br />
               product fits the way teams already work and that they’re prepared <br />
               for changes when it rolls out.<br />
 <br />
