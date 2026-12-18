@@ -34,7 +34,7 @@ const Home = () => {
       <section id="home" className="home">
         <div className="hero-content">
           <div className="titles">
-            <span className="title-item">DATA SCIENTIST</span>
+            <span className="title-item">PRODUCT MANAGER</span>
             <span className="title-separator"></span>
             <span className="title-item">FULL-STACK DEV</span>
             <span className="title-separator"></span>
@@ -48,19 +48,18 @@ const Home = () => {
           <div className="intro">
             <p>Hi! It's nice to meet you.</p>
             <p>
-              As an AI Engineer & Full-Stack Developer, I enjoy<br />
-              building intelligent systems that drive real impact.<br />
-              With expertise in machine learning, deep learning (CNNs,<br />
-              NLP), and software development, I focus on bridging the <br />
-              gap between AI research and practical applications. <br />
+              I manage the delivery of AI products within an organisation <br />
+              of around 3,000 people. The role involves bringing engineering, <br />
+              operations, and business teams together to define requirements, <br />
+              et priorities, and coordinate releases. That includes making sure the <br />
+              product fits the way teams already work and that they’re prepared <br />
+              for changes when it rolls out.<br />
 <br />
-              My interdisciplinary background in Biotechnology and Data <br />
-              Science gives me a unique perspective, enabling me to <br />
-              approach problems creatively and develop innovative solutions. <br />
-              Whether training neural networks, optimizing backend infrastructure, <br />
-              or crafting sleek frontends, I thrive at the intersection of AI <br />
-              and development. Always excited to collaborate on cutting-edge <br />
-              projects and push the boundaries of technology! 
+              I’m also hands-on in AI engineering and full-stack development, <br />
+              with experience across user interfaces, backend services, <br />
+              and AI integrations. I draw on that experience when assessing what a <br />
+              change will take to build, identifying dependencies early, and making <br />
+              decisions about scope and timelines.<br />
             </p>
           </div>
         </div>
@@ -453,7 +452,7 @@ const Home = () => {
           </p>
 
           <p className="work-description">
-            Developed AI-powered solutions and full-stack
+            Develop and lead AI-powered solutions and full-stack
             applications to improve credit and financial
             operations, focusing on automation,
             scalability, and business impact.
@@ -482,12 +481,12 @@ const Home = () => {
                 <h4>Key Achievements:</h4>
                 <ul>
                   <li>
-                    Spearheaded development of an internal
-                    omnichannel platform using React and Node.js
+                    Spearheaded the development, rollout and management of an internal
+                    omnichannel platform
                   </li>
                   <li>
-                    Contributed to an agentic chatbot using
-                    LangGraph and OpenAI APIs, helping increase
+                    Contributed to an agentic chatbot,
+                  helping increase
                     digital collections by 2000%
                   </li>
                   <li>
