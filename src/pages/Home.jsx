@@ -255,8 +255,8 @@ const Home = () => {
               <span className="project-date">Ongoing - Professional</span>
               <h3 className="project-title">Customer Relationship Management</h3>
               <p className="project-description">
-              An internal CRM for a high-volume contact centre, giving agents a single view of each customer's accounts, history and interactions across voice and chat. Built with React, Next.js and TypeScript, it helps agents manage customer relationships and resolve accounts efficiently through:
-              Customer 360 view: account details, notes, contact history and status in one place.
+              An internal CRM for a high-volume contact centre, giving agents a single view of each customer's accounts, history and interactions across voice and chat. Built with React, Next.js and TypeScript, it helps agents manage customer relationships and resolve accounts efficiently through a
+              customer 360 view.
 
               </p>
               {/* <ul className="project-features">
